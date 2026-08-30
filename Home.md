@@ -1,151 +1,109 @@
-# Build an NPM Package With Cursor AI
+# 📚 Complete Prompt Library
 
-This Wiki contains the complete prompt library for building and publishing a TypeScript npm package with Cursor AI.
+The pages below contain the **exact Cursor prompts used throughout the project**.
 
-The project package is:
+Follow them in order.
 
-**smart-env-check**
+## 🧠 Planning
 
-It is a lightweight package for validating environment variables in Node.js applications.
+### 1. [[01 Understand the Product]]
 
-## What You'll Build
+Define the problem, target developers, requirements, non-goals, expected behavior, and scope of version 1.
 
-The goal is to eventually support an API similar to:
-
-```typescript
-const env = validateEnv({
-  DATABASE_URL: {
-    type: "string",
-    required: true,
-  },
-
-  PORT: {
-    type: "number",
-    default: 3000,
-  },
-
-  DEBUG: {
-    type: "boolean",
-    default: false,
-  },
-});
-```
-
-The package will validate environment variables, convert supported values to the correct types, apply defaults, and provide useful validation errors.
+**Output:** `docs/PRODUCT.md`
 
 ---
 
-## Development Workflow
+### 2. [[02 — Design the Public API]]
 
-```text
-IDEA
- ↓
-UNDERSTAND
- ↓
-PRODUCT SPEC
- ↓
-PUBLIC API
- ↓
-TECH STACK
- ↓
-ARCHITECTURE
- ↓
-TESTING SPEC
- ↓
-SECURITY
- ↓
-IMPLEMENTATION PLAN
- ↓
-CURSOR CONTEXT
- ↓
-AI IMPLEMENTATION
- ↓
-TEST
- ↓
-TYPE CHECK
- ↓
-LINT
- ↓
-BUILD
- ↓
-CODE REVIEW
- ↓
-DOCUMENTATION
- ↓
-PACKAGE REVIEW
- ↓
-npm pack
- ↓
-LOCAL CONSUMER TEST
- ↓
-RELEASE CHECK
- ↓
-npm publish
- ↓
-FRESH INSTALL
- ↓
-VERIFY
-```
+Design how developers will interact with the package before deciding how it will be implemented.
+
+**Output:** `docs/API.md`
 
 ---
 
-# Prompt Library
+### 3. [[03 — Choose the Tech Stack]]
 
-## Planning
+Choose the Node.js version, TypeScript configuration, build tooling, testing framework, linting, formatting, and package strategy.
 
-1. **[[01 - Understand the Product]]**
-2. **[[02 - Design the Public API]]**
-3. **[[03 - Choose the Tech Stack]]**
-4. **[[04 - Design the Architecture]]**
-5. **[[05 - Define Testing]]**
-6. **[[06 - Security Review]]**
-7. **[[07 - Implementation Plan]]**
-
-## Cursor Setup & Development
-
-8. **[[08 - Cursor Rules]]**
-9. **[[09 - Build With Cursor]]**
-10. **[[10 - Review AI Code]]**
-
-## Documentation & Publishing
-
-11. **[[11 - Create README]]**
-12. **[[12 - Prepare npm Package]]**
-13. **[[13 - Test With npm pack]]**
-14. **[[14 - Release Checklist]]**
-15. **[[15 - Publish to npm]]**
-16. **[[16 - Verify Published Package]]**
+**Output:** `docs/TECH-STACK.md`
 
 ---
 
-## How to Use These Prompts
+### 4. [[04 — Design the Architecture]]
 
-Follow the Wiki pages in order.
+Define the internal package structure, responsibilities, exports, types, validation logic, and build output.
 
-Do **not** paste all the prompts into Cursor at once.
-
-Each step produces context or artifacts that later prompts depend on.
-
-After Cursor completes a step:
-
-1. Review the output.
-2. Check that it matches your requirements.
-3. Fix incorrect decisions before continuing.
-4. Run the required verification when applicable.
-5. Continue to the next page.
-
-> AI-generated output should be reviewed before it becomes project context.
+**Output:** `docs/ARCHITECTURE.md`
 
 ---
 
-## Core Principle
+### 5. [[05 — Define Testing]]
 
-**AI writes the code. You engineer the software.**
+Define what "working" means before Cursor writes the implementation.
 
-The purpose of this workflow is not simply to generate an npm package quickly.
-
-The purpose is to use AI while maintaining control over requirements, API design, architecture, testing, security, implementation, and publishing.
+**Output:** `docs/TESTING.md`
 
 ---
 
-**Start here → [[01 - Understand the Product]]**
+### 6. [[06 — Security Review]]
+
+Identify security risks involving environment variables, secrets, dependencies, error messages, and npm publishing.
+
+**Output:** `docs/SECURITY.md`
+
+---
+
+### 7. [[07 — Implementation Plan]]
+
+Turn the specifications into small, verifiable implementation phases.
+
+**Output:** `docs/IMPLEMENTATION-PLAN.md`
+
+---
+
+# 🤖 Cursor AI Development
+
+### 8. [[08 — Cursor Rules]]
+
+Create persistent project instructions that guide Cursor while working inside the repository.
+
+---
+
+### 9. [[09 — Build With Cursor]]
+
+Start implementation.
+
+Cursor works through the implementation plan **one controlled phase at a time**.
+
+---
+
+### 10. [[10 — Review AI Code]]
+
+Perform a structured pre-release review of the AI-generated implementation.
+
+---
+
+# 📖 Documentation & Publishing
+
+### 11. [[11 — Create the Package README]]
+
+Create documentation based on the **actual implemented public API**.
+
+---
+
+### 12. [[12 — Prepare the NPM Package]]
+
+Review `package.json`, exports, type declarations, build output, package metadata, and publishing configuration.
+
+---
+
+### 13. [[13 — Test With `npm pack`]]
+
+Create the actual npm package artifact and install it inside another project before publishing.
+
+---
+
+### 14. [[14 — Release Checklist]]
+
+Run the complete pre-release verification.
