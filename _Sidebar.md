@@ -4,7 +4,7 @@
 
 ## Planning
 
-- [[01 Understand the Product]]
+- [[01 — Understand the Product]]
 - [[02 — Design the Public API]]
 - [[03 — Choose the Tech Stack]]
 - [[04 — Design the Architecture]]
